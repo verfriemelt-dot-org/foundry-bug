@@ -9,7 +9,7 @@ use function Zenstruck\Foundry\faker;
 
 class FakerTest extends WebTestCase {
 
-    use Factories;
+//    use Factories;
 
     protected KernelBrowser $client;
 
